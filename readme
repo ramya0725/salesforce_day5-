@@ -1,0 +1,43 @@
+ What is Apex?
+Apex is Salesforce programming language used to build custom business logic when Flow and configuration are not enough.
+- Difference Between Flow vs Apex
+ -Flow 
+|No code tool
+Easy to use 
+ Best for simple automation 
+ Fast development 
+-apex
+coding language
+requires programming
+best for complex logic
+mare flexibility
+-Configuration vs Coding
+. Configuration means using clicks, settings, flow, validation rules.
+ .Coding means writing Apex classes, triggers, logic.
+Real Examples Where Apex Is Needed
+1. Complex fee calculation based on discounts.
+2. Payment gateway integration.
+3. Student eligibility checking using multiple conditions.
+ College Management System Design
+CRM
+Manage students, admissions, courses, faculty.
+--Objects
+- Student
+- Course
+- Faculty
+--Relationships
+Student linked with Course.
+--Validation
+Email field mandatory.
+--Flow
+Send automatic admission confirmation.
+--Apex
+Check seats availability and eligibility.
+--Pseudocode Examples
+text
+IF seats are full
+THEN block registration
+IF attendance < 75%
+THEN notify student
+IF fees unpaid
+THEN block hall ticket
